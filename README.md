@@ -3,7 +3,6 @@
 **Senior Fullstack Engineer | Flask • Vue.js • Async APIs • AI-Powered SaaS Platforms**
 
 📍 Austin, TX, USA  
-📞 +1-512-293-8721  
 📧 louispien@gmail.com  
 🔗 LinkedIn: https://linkedin.com/in/louis-byun  
 💻 GitHub: https://github.com/louisbyun  
